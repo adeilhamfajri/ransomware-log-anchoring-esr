@@ -1,0 +1,13 @@
+dataset,family,source,detections,high_value,span_min,hosts
+apt29_day1,APT29 day 1 (espionage emulation),OTRF,58811,3917,32.9,4
+apt29_day2,APT29 day 2 (espionage emulation),OTRF,182044,6315,35.3,4
+chaos_ransomware__sysmon,Chaos,Splunk,10213,24,15.0,2
+chaos_ransomware__spread_in_root_drives__sysmon,Chaos (drive spreading),Splunk,22380,130,15.0,2
+clop__clop_a__windows-sysmon,Clop,Splunk,47269,657,73.6,1
+conti__conti_leak__windows-sysmon,Conti (leaked builder),Splunk,11388,5,30.0,2
+conti__inf1__windows-sysmon,Conti,Splunk,4026,2,6.7,2
+lockbit_ransomware__sysmon,LockBit,Splunk,10016,85,15.0,2
+prestige_ransomware__sysmon,Prestige,Splunk,14815,33,15.0,2
+ransomware_ttp__data1__windows-sysmon,Ransomware TTP set 1,Splunk,36369,397,28.1,2
+ransomware_ttp__data2__windows-sysmon,Ransomware TTP set 2,Splunk,4606,57,7.1,1
+revil__inf1__windows-sysmon,REvil,Splunk,30389,40,60.0,2

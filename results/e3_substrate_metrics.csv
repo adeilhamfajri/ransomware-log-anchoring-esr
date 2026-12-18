@@ -1,0 +1,5 @@
+substrate,throughput_events_s,commit_latency_ms,artefact_bytes,note
+(a) local hash chain,411147.48619719676,0.0,32.0,on host; erased with the host's logs
+(b) TCP log forwarding (loopback),108312.5638215559,0.0637419999947042,1605.0,loopback only; real network adds RTT
+(c) RFC 3161 TSA (local openssl),,7.698534000006418,900.0,per batch root; network TSA adds RTT
+(d/e) EVM anchor tx,,,32.0,"gas per anchor: {'calldata to EOA': 22280, 'event log (LOG0)': 22280, 'storage map (SSTORE)': 43620}"

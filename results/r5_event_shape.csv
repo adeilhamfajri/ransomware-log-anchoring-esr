@@ -1,0 +1,21 @@
+event_shape,delta,late15_mean
+uniform,10 s,0.9777772920240667
+uniform,1 min,0.9500076117935239
+uniform,5 min,0.8165819186167426
+uniform,15 min,0.48335870267707326
+uniform,1 h,0.1218177314152385
+"front-loaded Beta(1,2)",10 s,0.9994958736095944
+"front-loaded Beta(1,2)",1 min,0.9971299627780995
+"front-loaded Beta(1,2)",5 min,0.9570837664489332
+"front-loaded Beta(1,2)",15 min,0.6497997793529058
+"front-loaded Beta(1,2)",1 h,0.16364440092911645
+"back-loaded Beta(2,1)",10 s,0.9560587104385394
+"back-loaded Beta(2,1)",1 min,0.9028852608089483
+"back-loaded Beta(2,1)",5 min,0.6760800707845518
+"back-loaded Beta(2,1)",15 min,0.3169176260012409
+"back-loaded Beta(2,1)",1 h,0.07999106190136054
+"strongly back-loaded Beta(4,1)",10 s,0.9140875616568036
+"strongly back-loaded Beta(4,1)",1 min,0.8165405424466176
+"strongly back-loaded Beta(4,1)",5 min,0.4818926706620734
+"strongly back-loaded Beta(4,1)",15 min,0.1838787977316497
+"strongly back-loaded Beta(4,1)",1 h,0.04652947701491199

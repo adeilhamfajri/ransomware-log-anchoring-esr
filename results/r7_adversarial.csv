@@ -1,0 +1,141 @@
+dataset,W_min,delta,scenario,esr_mean,esr_p10,esr_worst,esr_v_mean
+apt29_day1,15,1 min,clearing at injected times (baseline),0.9535843653038276,0.884576405734115,0.559331797235023,
+apt29_day1,15,1 min,clearing right after densest 60-s burst,0.6678712562396008,0.6678712562396008,0.5646145313366612,
+apt29_day1,15,1 min,clearing just before the next commit,0.9208468862581648,0.7870791205858807,0.553381777529346,
+apt29_day1,15,1 min,agent stopped 1 min before clearing,0.8876929964522522,0.7506847624246294,0.41013824884792627,
+apt29_day1,15,1 min,agent stopped 5 min before clearing,0.6193675012814442,0.27907285059901343,0.25614218504966024,
+apt29_day1,15,1 min,collector down 1 min before clearing,0.9352451050286518,0.8326791398689644,0.559331797235023,0.9535843653038276
+apt29_day1,15,1 min,collector down 5 min before clearing,0.6679348623053528,0.31228363461846104,0.27414330218068533,0.9535843653038276
+apt29_day1,15,5 min,clearing at injected times (baseline),0.82051242946641,0.5669556147894637,0.2692106638787245,
+apt29_day1,15,5 min,clearing right after densest 60-s burst,0.4441295757071547,0.4441295757071547,0.32390460343871325,
+apt29_day1,15,5 min,clearing just before the next commit,0.6517549956562065,0.28759922470375754,0.2692106638787245,
+apt29_day1,15,5 min,agent stopped 1 min before clearing,0.7536738960910314,0.43009032256885027,0.25614218504966024,
+apt29_day1,15,5 min,agent stopped 5 min before clearing,0.4959889270696488,0.2241053573262527,0.06734006734006734,
+apt29_day1,15,5 min,collector down 1 min before clearing,0.8168388331349618,0.5618591067867921,0.2692106638787245,0.82051242946641
+apt29_day1,15,5 min,collector down 5 min before clearing,0.6675906826064542,0.31228363461846104,0.2692106638787245,0.82051242946641
+apt29_day2,15,1 min,clearing at injected times (baseline),0.935400950264863,0.8175816675390277,0.46742712294043093,
+apt29_day2,15,1 min,clearing right after densest 60-s burst,0.5606084489281211,0.5606084489281211,0.4701134930643127,
+apt29_day2,15,1 min,clearing just before the next commit,0.8940619766063445,0.6818360521649758,0.46742712294043093,
+apt29_day2,15,1 min,agent stopped 1 min before clearing,0.8524602534889849,0.6231321789294941,0.41216730038022814,
+apt29_day2,15,1 min,agent stopped 5 min before clearing,0.5437130865390004,0.316720887531486,0.15984455958549224,
+apt29_day2,15,1 min,collector down 1 min before clearing,0.9109502243501776,0.7689229578647873,0.46742712294043093,0.935400950264863
+apt29_day2,15,1 min,collector down 5 min before clearing,0.5915684733195598,0.33817524373726715,0.28898426323319026,0.935400950264863
+apt29_day2,15,5 min,clearing at injected times (baseline),0.7717588859529199,0.599890322158198,0.221173104434907,
+apt29_day2,15,5 min,clearing right after densest 60-s burst,0.4252443253467844,0.4252443253467844,0.2537200504413619,
+apt29_day2,15,5 min,clearing just before the next commit,0.5762679114850481,0.3355184180928489,0.221173104434907,
+apt29_day2,15,5 min,agent stopped 1 min before clearing,0.6933721300646415,0.4874198604338214,0.15984455958549224,
+apt29_day2,15,5 min,agent stopped 5 min before clearing,0.41174171215730493,0.1877702015576565,0.06818181818181818,
+apt29_day2,15,5 min,collector down 1 min before clearing,0.7668022822857309,0.5806307579503592,0.221173104434907,0.7717588859529199
+apt29_day2,15,5 min,collector down 5 min before clearing,0.5911993520901775,0.33814825255515296,0.221173104434907,0.7717588859529199
+chaos_ransomware__sysmon,5,1 min,clearing at injected times (baseline),0.8895128266891484,0.5266375858123571,0.0,
+chaos_ransomware__sysmon,5,1 min,clearing right after densest 60-s burst,0.501358695652174,0.501358695652174,0.0,
+chaos_ransomware__sysmon,5,1 min,clearing just before the next commit,0.834096109839817,0.0,0.0,
+chaos_ransomware__sysmon,5,1 min,agent stopped 1 min before clearing,0.7304061784897025,0.0,0.0,
+chaos_ransomware__sysmon,5,1 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+chaos_ransomware__sysmon,5,1 min,collector down 1 min before clearing,0.8571045480549199,0.11650815217391308,0.0,0.8895128266891484
+chaos_ransomware__sysmon,5,1 min,collector down 5 min before clearing,0.0,0.0,0.0,0.8895128266891484
+chaos_ransomware__sysmon,5,5 min,clearing at injected times (baseline),0.5067488365985521,0.1058316647597254,0.0,
+chaos_ransomware__sysmon,5,5 min,clearing right after densest 60-s burst,0.09986413043478261,0.09986413043478261,0.0,
+chaos_ransomware__sysmon,5,5 min,clearing just before the next commit,0.0,0.0,0.0,
+chaos_ransomware__sysmon,5,5 min,agent stopped 1 min before clearing,0.32856399377065854,0.0,0.0,
+chaos_ransomware__sysmon,5,5 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+chaos_ransomware__sysmon,5,5 min,collector down 1 min before clearing,0.49997417683702006,0.023777173913043483,0.0,0.5067488365985521
+chaos_ransomware__sysmon,5,5 min,collector down 5 min before clearing,0.0,0.0,0.0,0.5067488365985521
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,clearing at injected times (baseline),0.7969047999819489,0.48263888888888884,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,clearing right after densest 60-s burst,0.03819444444444445,0.03819444444444445,0.015873015873015872,
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,clearing just before the next commit,0.6571592350359103,0.047619047619047616,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,agent stopped 1 min before clearing,0.5142059582320962,0.034722222222222224,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,collector down 1 min before clearing,0.7243507740624588,0.232421875,0.0,0.7969047999819489
+chaos_ransomware__spread_in_root_drives__sysmon,5,1 min,collector down 5 min before clearing,0.0,0.0,0.0,0.7969047999819489
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,clearing at injected times (baseline),0.3451392720167033,0.15128968253968253,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,clearing right after densest 60-s burst,0.014632936507936508,0.014632936507936508,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,clearing just before the next commit,0.0,0.0,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,agent stopped 1 min before clearing,0.18618168241127123,0.013888888888888888,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,collector down 1 min before clearing,0.3312819009619119,0.099609375,0.0,0.3451392720167033
+chaos_ransomware__spread_in_root_drives__sysmon,5,5 min,collector down 5 min before clearing,0.0,0.0,0.0,0.3451392720167033
+clop__clop_a__windows-sysmon,15,1 min,clearing at injected times (baseline),0.9587975302246502,0.9458333333333334,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,1 min,clearing right after densest 60-s burst,0.0031502016129032265,0.0031502016129032265,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,1 min,clearing just before the next commit,0.9344396246562812,0.9041666666666667,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,1 min,agent stopped 1 min before clearing,0.910584854824085,0.7272727272727274,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,1 min,agent stopped 5 min before clearing,0.714357609782252,0.0028561827956989257,0.0,
+clop__clop_a__windows-sysmon,15,1 min,collector down 1 min before clearing,0.9446689799605619,0.9333333333333335,0.002688172043010753,0.9587975302246502
+clop__clop_a__windows-sysmon,15,1 min,collector down 5 min before clearing,0.7541063466931669,0.004236159659109825,0.002688172043010753,0.9587975302246502
+clop__clop_a__windows-sysmon,15,5 min,clearing at injected times (baseline),0.8627763472177415,0.4731342116240267,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,5 min,clearing right after densest 60-s burst,0.0027721774193548397,0.0027721774193548397,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,5 min,clearing just before the next commit,0.7417416207840231,0.0028920736376044478,0.002688172043010753,
+clop__clop_a__windows-sysmon,15,5 min,agent stopped 1 min before clearing,0.8138818384463815,0.2903341675936226,0.0,
+clop__clop_a__windows-sysmon,15,5 min,agent stopped 5 min before clearing,0.567060438316467,0.0026881720430107533,0.0,
+clop__clop_a__windows-sysmon,15,5 min,collector down 1 min before clearing,0.860052214271283,0.4731342116240267,0.002688172043010753,0.8627763472177415
+clop__clop_a__windows-sysmon,15,5 min,collector down 5 min before clearing,0.7538296835912347,0.004215158315023803,0.002688172043010753,0.8627763472177415
+lockbit_ransomware__sysmon,5,1 min,clearing at injected times (baseline),0.7712552044031289,0.26167168674698793,0.0,
+lockbit_ransomware__sysmon,5,1 min,clearing right after densest 60-s burst,0.03332078313253012,0.03332078313253012,0.024096385542168676,
+lockbit_ransomware__sysmon,5,1 min,clearing just before the next commit,0.6215440654518102,0.0,0.0,
+lockbit_ransomware__sysmon,5,1 min,agent stopped 1 min before clearing,0.4981275611044751,0.0,0.0,
+lockbit_ransomware__sysmon,5,1 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+lockbit_ransomware__sysmon,5,1 min,collector down 1 min before clearing,0.682771253166082,0.012048192771084336,0.0,0.7712552044031289
+lockbit_ransomware__sysmon,5,1 min,collector down 5 min before clearing,0.0,0.0,0.0,0.7712552044031289
+lockbit_ransomware__sysmon,5,5 min,clearing at injected times (baseline),0.3273144921790444,0.056852409638554216,0.0,
+lockbit_ransomware__sysmon,5,5 min,clearing right after densest 60-s burst,0.019766566265060237,0.019766566265060237,0.0,
+lockbit_ransomware__sysmon,5,5 min,clearing just before the next commit,0.0,0.0,0.0,
+lockbit_ransomware__sysmon,5,5 min,agent stopped 1 min before clearing,0.17264740680389426,0.0,0.0,
+lockbit_ransomware__sysmon,5,5 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+lockbit_ransomware__sysmon,5,5 min,collector down 1 min before clearing,0.3094549560406637,0.007906626506024098,0.0,0.3273144921790444
+lockbit_ransomware__sysmon,5,5 min,collector down 5 min before clearing,0.0,0.0,0.0,0.3273144921790444
+prestige_ransomware__sysmon,5,1 min,clearing at injected times (baseline),0.7352701822916666,0.053125000000000006,0.0,
+prestige_ransomware__sysmon,5,1 min,clearing right after densest 60-s burst,0.006510416666666666,0.006510416666666666,0.0,
+prestige_ransomware__sysmon,5,1 min,clearing just before the next commit,0.6019965277777778,0.0,0.0,
+prestige_ransomware__sysmon,5,1 min,agent stopped 1 min before clearing,0.48136393229166663,0.0,0.0,
+prestige_ransomware__sysmon,5,1 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+prestige_ransomware__sysmon,5,1 min,collector down 1 min before clearing,0.65777587890625,0.0,0.0,0.7352701822916666
+prestige_ransomware__sysmon,5,1 min,collector down 5 min before clearing,0.0,0.0,0.0,0.7352701822916666
+prestige_ransomware__sysmon,5,5 min,clearing at injected times (baseline),0.3414566113753019,0.010546875,0.0,
+prestige_ransomware__sysmon,5,5 min,clearing right after densest 60-s burst,0.0013020833333333333,0.0013020833333333333,0.0,
+prestige_ransomware__sysmon,5,5 min,clearing just before the next commit,0.0,0.0,0.0,
+prestige_ransomware__sysmon,5,5 min,agent stopped 1 min before clearing,0.19372440651419082,0.0,0.0,
+prestige_ransomware__sysmon,5,5 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+prestige_ransomware__sysmon,5,5 min,collector down 1 min before clearing,0.3254789638058575,0.0,0.0,0.3414566113753019
+prestige_ransomware__sysmon,5,5 min,collector down 5 min before clearing,0.0,0.0,0.0,0.3414566113753019
+ransomware_ttp__data1__windows-sysmon,15,1 min,clearing at injected times (baseline),0.9897313058020245,0.9594995700949884,0.8414239482200647,
+ransomware_ttp__data1__windows-sysmon,15,1 min,clearing right after densest 60-s burst,0.8841765873015872,0.8841765873015872,0.8703703703703703,
+ransomware_ttp__data1__windows-sysmon,15,1 min,clearing just before the next commit,0.9813682801045758,0.9436937159821871,0.8414239482200647,
+ransomware_ttp__data1__windows-sysmon,15,1 min,agent stopped 1 min before clearing,0.9729247629741595,0.9006116590432629,0.8272425249169435,
+ransomware_ttp__data1__windows-sysmon,15,1 min,agent stopped 5 min before clearing,0.7937722156225361,0.417582920320244,0.34572490706319703,
+ransomware_ttp__data1__windows-sysmon,15,1 min,collector down 1 min before clearing,0.9850339090046736,0.9488372093023257,0.8414239482200647,0.9897313058020245
+ransomware_ttp__data1__windows-sysmon,15,1 min,collector down 5 min before clearing,0.8346811773093871,0.4355802126675914,0.39100346020761245,0.9897313058020245
+ransomware_ttp__data1__windows-sysmon,15,5 min,clearing at injected times (baseline),0.9329896303620409,0.7696756812309139,0.39100346020761245,
+ransomware_ttp__data1__windows-sysmon,15,5 min,clearing right after densest 60-s burst,0.7061838624338624,0.7061838624338624,0.5423280423280423,
+ransomware_ttp__data1__windows-sysmon,15,5 min,clearing just before the next commit,0.821432077875532,0.42519178736272484,0.39100346020761245,
+ransomware_ttp__data1__windows-sysmon,15,5 min,agent stopped 1 min before clearing,0.8938563259851341,0.6639981775300172,0.34572490706319703,
+ransomware_ttp__data1__windows-sysmon,15,5 min,agent stopped 5 min before clearing,0.6584782141621794,0.3777011247736155,0.0,
+ransomware_ttp__data1__windows-sysmon,15,5 min,collector down 1 min before clearing,0.9320316832889519,0.7691640239605356,0.39100346020761245,0.9329896303620409
+ransomware_ttp__data1__windows-sysmon,15,5 min,collector down 5 min before clearing,0.8344749752559771,0.4355802126675914,0.39100346020761245,0.9329896303620409
+ransomware_ttp__data2__windows-sysmon,5,1 min,clearing at injected times (baseline),1.0,1.0,1.0,
+ransomware_ttp__data2__windows-sysmon,5,1 min,clearing right after densest 60-s burst,1.0,1.0,1.0,
+ransomware_ttp__data2__windows-sysmon,5,1 min,clearing just before the next commit,1.0,1.0,1.0,
+ransomware_ttp__data2__windows-sysmon,5,1 min,agent stopped 1 min before clearing,0.9750939849624061,0.9210761278195488,0.49122807017543857,
+ransomware_ttp__data2__windows-sysmon,5,1 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+ransomware_ttp__data2__windows-sysmon,5,1 min,collector down 1 min before clearing,1.0,1.0,1.0,1.0
+ransomware_ttp__data2__windows-sysmon,5,1 min,collector down 5 min before clearing,0.0,0.0,0.0,1.0
+ransomware_ttp__data2__windows-sysmon,5,5 min,clearing at injected times (baseline),0.6089481516290727,0.4292606516290727,0.0,
+ransomware_ttp__data2__windows-sysmon,5,5 min,clearing right after densest 60-s burst,0.39528508771929827,0.39528508771929827,0.0,
+ransomware_ttp__data2__windows-sysmon,5,5 min,clearing just before the next commit,0.0,0.0,0.0,
+ransomware_ttp__data2__windows-sysmon,5,5 min,agent stopped 1 min before clearing,0.40894815162907266,0.22613565162907268,0.0,
+ransomware_ttp__data2__windows-sysmon,5,5 min,agent stopped 5 min before clearing,0.0,0.0,0.0,
+ransomware_ttp__data2__windows-sysmon,5,5 min,collector down 1 min before clearing,0.6089481516290727,0.4292606516290727,0.0,0.6089481516290727
+ransomware_ttp__data2__windows-sysmon,5,5 min,collector down 5 min before clearing,0.0,0.0,0.0,0.6089481516290727
+revil__inf1__windows-sysmon,15,1 min,clearing at injected times (baseline),0.9601250216587324,0.9075892857142857,0.0,
+revil__inf1__windows-sysmon,15,1 min,clearing right after densest 60-s burst,0.0,0.0,0.0,
+revil__inf1__windows-sysmon,15,1 min,clearing just before the next commit,0.9336139842315859,0.8571428571428571,0.0,
+revil__inf1__windows-sysmon,15,1 min,agent stopped 1 min before clearing,0.9057341091315615,0.7520833333333334,0.0,
+revil__inf1__windows-sysmon,15,1 min,agent stopped 5 min before clearing,0.6873277016772898,0.0,0.0,
+revil__inf1__windows-sysmon,15,1 min,collector down 1 min before clearing,0.9451854429345744,0.8706666666666668,0.0,0.9601250216587324
+revil__inf1__windows-sysmon,15,1 min,collector down 5 min before clearing,0.7260029051408362,0.0,0.0,0.9601250216587324
+revil__inf1__windows-sysmon,15,5 min,clearing at injected times (baseline),0.8486648485515814,0.6176647727272728,0.0,
+revil__inf1__windows-sysmon,15,5 min,clearing right after densest 60-s burst,0.0,0.0,0.0,
+revil__inf1__windows-sysmon,15,5 min,clearing just before the next commit,0.7132533618380247,0.0,0.0,
+revil__inf1__windows-sysmon,15,5 min,agent stopped 1 min before clearing,0.7940635328200064,0.42185227272727277,0.0,
+revil__inf1__windows-sysmon,15,5 min,agent stopped 5 min before clearing,0.5670303536316146,0.0,0.0,
+revil__inf1__windows-sysmon,15,5 min,collector down 1 min before clearing,0.8457441321197031,0.6176647727272728,0.0,0.8486648485515814
+revil__inf1__windows-sysmon,15,5 min,collector down 5 min before clearing,0.7256363212534807,0.0,0.0,0.8486648485515814

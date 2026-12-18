@@ -1,0 +1,64 @@
+model,dataset,clear_before_deploy_min,delta,esr_agent_survives,esr_agent_killed
+uniform events,E1 (38 DFIR timelines),0,1 min,0.9501062255984881,0.9501062255984881
+replay,apt29_day1,0,1 min,0.9535843653038276,0.9535843653038276
+replay,apt29_day2,0,1 min,0.935400950264863,0.935400950264863
+replay,clop__clop_a__windows-sysmon,0,1 min,0.9587975302246502,0.9587975302246502
+replay,ransomware_ttp__data1__windows-sysmon,0,1 min,0.9897313058020245,0.9897313058020245
+replay,revil__inf1__windows-sysmon,0,1 min,0.9601250216587324,0.9601250216587324
+uniform events,E1 (38 DFIR timelines),0,5 min,0.8156515906789382,0.8156515906789382
+replay,apt29_day1,0,5 min,0.82051242946641,0.82051242946641
+replay,apt29_day2,0,5 min,0.7717588859529199,0.7717588859529199
+replay,clop__clop_a__windows-sysmon,0,5 min,0.8627763472177415,0.8627763472177415
+replay,ransomware_ttp__data1__windows-sysmon,0,5 min,0.932989630362041,0.9329896303620409
+replay,revil__inf1__windows-sysmon,0,5 min,0.8486648485515814,0.8486648485515814
+uniform events,E1 (38 DFIR timelines),0,15 min,0.4835098938096293,0.4835098938096293
+replay,apt29_day1,0,15 min,0.48543205819153834,0.48543205819153834
+replay,apt29_day2,0,15 min,0.4294273909475955,0.4294273909475955
+replay,clop__clop_a__windows-sysmon,0,15 min,0.5411376176280879,0.5411376176280879
+replay,ransomware_ttp__data1__windows-sysmon,0,15 min,0.6095536087152454,0.6095536087152454
+replay,revil__inf1__windows-sysmon,0,15 min,0.5379287019915238,0.5379287019915238
+uniform events,E1 (38 DFIR timelines),5,1 min,0.9500971897210955,0.6167638563877621
+replay,apt29_day1,5,1 min,0.9438736742463152,0.5579155184696872
+replay,apt29_day2,5,1 min,0.9487387864481683,0.553951146852294
+replay,clop__clop_a__windows-sysmon,5,1 min,0.9571868796735619,0.6831264011709669
+replay,ransomware_ttp__data1__windows-sysmon,5,1 min,0.9758816688931446,0.9420893157480693
+replay,revil__inf1__windows-sysmon,5,1 min,0.9545396731217966,0.6968003978779841
+uniform events,E1 (38 DFIR timelines),5,5 min,0.8175036449132995,0.4841703115799661
+replay,apt29_day1,5,5 min,0.7985318106458151,0.4125736548691874
+replay,apt29_day2,5,5 min,0.8148660552735193,0.4200784156776449
+replay,clop__clop_a__windows-sysmon,5,5 min,0.8143164662411758,0.540255987738581
+replay,ransomware_ttp__data1__windows-sysmon,5,5 min,0.8402688484156886,0.8064764952706135
+replay,revil__inf1__windows-sysmon,5,5 min,0.8163584701558273,0.5586191949120147
+uniform events,E1 (38 DFIR timelines),5,15 min,0.5445944417120189,0.21126110837868556
+replay,apt29_day1,5,15 min,0.5591162814947751,0.17315812571814737
+replay,apt29_day2,5,15 min,0.5719540750558415,0.17716643545996713
+replay,clop__clop_a__windows-sysmon,5,15 min,0.5114756131382964,0.23741513463570157
+replay,ransomware_ttp__data1__windows-sysmon,5,15 min,0.3904725549956845,0.3566802018506094
+replay,revil__inf1__windows-sysmon,5,15 min,0.505812362609663,0.24807308736585051
+uniform events,E1 (38 DFIR timelines),15,1 min,1.0,0.0
+replay,apt29_day1,15,1 min,1.0,0.0
+replay,apt29_day2,15,1 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,15,1 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,15,1 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),15,5 min,1.0,0.0
+replay,apt29_day1,15,5 min,1.0,0.0
+replay,apt29_day2,15,5 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,15,5 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,15,5 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),15,15 min,1.0,0.0
+replay,apt29_day1,15,15 min,1.0,0.0
+replay,apt29_day2,15,15 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,15,15 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,15,15 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),30,1 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,30,1 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,30,1 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),30,5 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,30,5 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,30,5 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),30,15 min,1.0,0.0
+replay,clop__clop_a__windows-sysmon,30,15 min,1.0,0.0
+replay,revil__inf1__windows-sysmon,30,15 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),60,1 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),60,5 min,1.0,0.0
+uniform events,E1 (38 DFIR timelines),60,15 min,1.0,0.0
