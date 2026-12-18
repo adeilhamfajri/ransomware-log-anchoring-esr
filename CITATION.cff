@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Anchoring Interval and Evidence Survival of Blockchain-Anchored Logs under Ransomware: code and data"
+authors:
+  - family-names: Fajri
+    given-names: Ade Ilham
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Irawan
+    given-names: Mohammad Isa
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Mahananto
+    given-names: Faizal
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+license: MIT
+repository-code: "https://github.com/adeilhamfajri/ransomware-log-anchoring-esr"
+date-released: 2026-12-18
