@@ -1,0 +1,46 @@
+report_date,family,ttr_h,ttr_precision,log_cleared,clear_timing,evtlog_svc_stopped,defense_off,ransomware_deployed
+2026-06-29,Akira,44.0,h,0,,0,0,True
+2026-05-11,The Gentlemen,72.0,d,1,pre_deploy_short,0,1,True
+2026-02-23,LockBit (ActiveMQ),419.0,h,1,unstated,0,1,True
+2025-12-17,Lynx,178.0,h,0,,0,0,True
+2025-09-08,none (Play/RansomHub/DragonForce affiliate),,-,0,,0,1,False
+2025-06-30,RansomHub,118.0,h,1,at_deploy,0,0,True
+2025-05-19,ELPACO-team,62.0,h,1,unstated,0,1,True
+2025-04-28,Fog,,-,0,,0,0,True
+2025-03-31,BlackSuit (fake Zoom),194.0,h,0,,0,0,True
+2025-02-24,LockBit (Confluence),2.104,m,1,pre_deploy_short,0,1,True
+2025-01-27,LockBit (CS+SOCKS),239.0,h,0,,0,1,True
+2024-09-30,BlackCat (Nitrogen),156.0,h,1,at_deploy,0,0,True
+2024-08-26,BlackSuit,328.0,h,0,,0,0,True
+2024-06-10,ALPHV (IcedID),180.0,h,0,,0,0,True
+2024-04-29,Dagon Locker,684.0,h,0,,1,1,True
+2024-04-01,Nokoyawa (OneNote),812.0,h,0,,0,0,True
+2024-01-29,Trigona,2.817,m,0,,0,1,True
+2023-12-04,BlueSky,0.533,m,0,,0,1,True
+2023-09-25,Hive,61.0,h,0,,0,0,True
+2023-08-28,Nokoyawa (HTML smuggling),12.0,h,0,,0,0,True
+2023-05-22,Nokoyawa (macro),148.0,h,0,,0,0,True
+2023-04-03,Quantum (ISO),78.0,h,0,,0,1,True
+2022-11-28,Quantum (Emotet),154.0,h,0,,0,0,True
+2022-04-25,Quantum,3.733,m,0,,0,0,True
+2022-04-04,Conti (stolen images),456.0,d,0,,0,1,True
+2021-12-13,Diavol,42.0,h,0,,0,0,True
+2021-11-29,Conti (Bazar),120.0,d,0,,0,0,True
+2021-11-15,BitLocker/DiskCryptor (ProxyShell),42.0,h,0,,1,1,True
+2021-10-18,XingLocker,23.0,h,0,,0,1,True
+2021-08-01,Conti (BazarCall),48.0,d,0,,0,1,True
+2021-05-12,Conti,59.0,h,0,,0,1,True
+2021-03-29,REvil,4.5,h,0,,0,1,True
+2021-01-31,"none (Bazar, Ryuk likely)",,-,0,,0,0,False
+2020-11-23,PYSA,7.5,h,0,,0,1,True
+2020-11-05,Ryuk (speed run),2.0,h,0,,0,0,True
+2020-10-18,Ryuk (5 h),5.0,h,0,,0,0,True
+2020-10-08,Ryuk (return),29.0,h,0,,0,1,True
+2020-08-31,NetWalker,1.0,m,0,,0,0,True
+2020-07-13,Harma/Dharma (RDP),0.283,m,0,,0,0,True
+2020-06-21,Snatch,5.0,h_upper,0,,0,1,True
+2020-06-16,Dharma (logdelete),,-,1,pre_deploy_short,0,0,True
+2020-06-10,LockBit (no spread),,-,0,,0,1,True
+2020-04-14,Dharma (honeypot),,-,0,,0,1,True
+2020-04-04,GoGoogle,1.0,h,1,at_deploy,0,1,True
+2025-09-29,none (Lunar Spider),,-,0,,0,0,False
